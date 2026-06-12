@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "llmquant-data": {
+      "command": "node",
+      "args": ["/home/user/data-mcp/dist/index.js"],
+      "env": {
+        "LLMQUANT_API_KEY": "${LLMQUANT_API_KEY}"
+      }
+    }
+  }
+}
